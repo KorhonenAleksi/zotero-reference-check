@@ -1,6 +1,6 @@
 # Zotero Reference Check
 
-A Zotero 9/10 plugin that gets selected items ready for a journal's reference
+A Zotero 9–11 plugin that gets selected items ready for a journal's reference
 list. Right-click the items for two commands:
 
 - **Clean up references…** removes the leftovers database and catalogue
@@ -148,7 +148,7 @@ in your Zotero data folder.
 
 ## Install
 
-Requires Zotero 9 or 10.
+Requires Zotero 9, 10 or 11.
 
 1. Download `zotero-reference-check.xpi` from the latest
    [release](https://github.com/KorhonenAleksi/zotero-reference-check/releases/latest).

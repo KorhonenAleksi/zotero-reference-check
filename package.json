@@ -1,7 +1,7 @@
 {
   "name": "zotero-reference-check",
   "type": "module",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Gets references ready for submission: cleans database leftovers out of them and fills missing details from Crossref, after confirmation",
   "config": {
     "addonName": "Zotero Reference Check",
